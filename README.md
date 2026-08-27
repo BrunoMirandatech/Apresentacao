@@ -30,3 +30,4 @@ Atualmente, meu foco de aprendizado está em:
 Fique à vontade para entrar em contato comigo. Adoro trocar ideias sobre programação, estudos e transição de carreira!
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brunomirandatech)
+Email: brunomirandamp@hotmail.com
